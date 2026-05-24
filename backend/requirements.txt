@@ -1,0 +1,34 @@
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+
+# Config
+pydantic-settings==2.6.1
+
+# Async PostgreSQL
+asyncpg==0.30.0
+sqlalchemy[asyncio]==2.0.36
+
+# Qdrant
+qdrant-client==1.12.1
+
+# OpenAI (embeddings + generation)
+openai==1.57.0
+
+# Cohere (reranking)
+cohere==5.13.0
+
+# Anthropic (optional alternative LLM)
+anthropic==0.40.0
+
+# Evaluation
+ragas==0.2.6
+datasets==3.2.0
+
+# Chunking / NLP
+tiktoken==0.8.0
+sentence-transformers==3.3.1
+
+# Utilities
+tenacity==9.0.0
+httpx==0.28.1

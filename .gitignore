@@ -1,0 +1,63 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# Data — never commit raw documents or processed embeddings
+data/raw/
+data/processed/
+data/eval/results/
+
+# Keep eval questions structure but not results
+!data/eval/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Qdrant local storage
+qdrant_storage/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker volumes (local only)
+postgres_data/
+qdrant_data/
+
+# Logs
+*.log
+logs/
+
+CLAUDE.md
